@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(139, 92, 246, 0.18), transparent 60%),
+    linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 1) 100%);
+  font-family: var(--font-body), ui-sans-serif, system-ui;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid theme('colors.accent');
+  outline-offset: 4px;
+}
